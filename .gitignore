@@ -1,0 +1,5 @@
+tools/bakes/trailer_tmp/
+*.blend1
+*.blend
+tools/qa_*.png
+__pycache__/
