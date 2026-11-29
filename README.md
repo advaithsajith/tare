@@ -22,3 +22,6 @@ WASD move, mouse look, Shift run, E use, F torch, Esc pause.
 ## Development
 - Blender assets: `tools/make_jar.py` then `tools/crunch_jar.py`. Hans and the Shrink come from Live Weight.
 - Test hooks: `HW.dbg.begin(worst)`, `go(0-5)`, `tp`, `meet()`, `choose(bool)`, `state()`, `HW.step(seconds)`; `tools/playbot.js` plays it with input events only (`PB.auto`).
+
+## Windows download
+`Tare-win64.exe` on the [releases page](https://github.com/advaithsajith/tare/releases) runs the same game in its own window. It needs Microsoft Edge or Chrome, installs nothing, and is not code-signed, so Windows SmartScreen will ask before the first run.
